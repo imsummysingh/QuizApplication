@@ -8,7 +8,7 @@ import lombok.Data;
 public class Question {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.SEQUENCE)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
     private String questionTitle;
     private String option1;
@@ -17,6 +17,7 @@ public class Question {
     private String option4;
     private String rightAnswer;
     private String difficultyLevel;
+    private String category;
 
 
     public Integer getId() {
@@ -38,6 +39,13 @@ public class Question {
     }
     public void setOption1(String option1) {
         this.option1 = option1;
+    }
+
+    public String getOption2() {
+        return option2;
+    }
+    public void setOption2(String option2) {
+        this.option2 = option2;
     }
 
     public String getOption3() {
@@ -66,6 +74,13 @@ public class Question {
     }
     public void setDifficultyLevel(String difficultyLevel) {
         this.difficultyLevel = difficultyLevel;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+    public void setCategory(String category) {
+        this.category = category;
     }
 
 }
